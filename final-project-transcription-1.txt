@@ -1,0 +1,16 @@
+All right, hello, this is the final project. Just before I get into everything, this is a project I use, ChatGPT, Codex, and then the Purdue Gen. AI Studio. This is not financial advice. This is a
+class project. So to start out, you know, the main goal of my project was to figure out how the valuation of a company could influence a larger portfolio decision. To do this, I combined two of my previous projects, the Walmart valuation project and my Meridian Foundation portfolio project.
+My Walmart project focused on determining.
+What the goal?
+It focused on.
+Though the Walmart focused on determining what the company was worth, while my Meridian project focused on how to allocate investments, while managing risk and following portfolio requirements. By combining them, I could use, I could see how changes at the company level might affect decisions at the portfolio level.
+So...
+I used Codex throughout the development process to help combine my previous projects, build a dashboard, and test whether everything was working correctly. One issue I ran into was that both projects had packages with the same name. This created risks that the application would pull information from the wrong project.
+Codex helped me address this by loading the Meridian backtest separately while keeping the original Walmart valuation model. I also made sure the application distinguished between actual financial data and hypothetical assumptions used for scenario analysis. Moving on.
+One of the biggest things I learned was that just because AI gives you an answer that looks correct doesn't necessarily mean it's correct. During testing, I found that AI could say the portfolio met its investment requirements, even when the actual calculation showed that it failed. I also challenged a separate AI response because a short period
+of historical performance isn't enough to prove whether a portfolio consistently meets requirements. This showed me why it was important to compare AI-generated responses with the actual financial results, instead of simply accepting what the AI told me, essentially. Moving on.
+before running my experiment, I had some predictions here. And you can see what this is what I predicted all of these things. And this was my reasoning. And then
+Going down to the actual experiment.
+big thing, the base intrinsic value went from 22.75 to 18.55, which was a decrease. And that was from the, again, that was from the risk-free rate going from 4.0 to 5.1. So
+I mean, just my biggest take away from this project was understanding how important it is to know where the numbers come from and how this affects your final decision. Even when the evaluation looks convincing, that doesn't automatically mean...
+It's like a good investment that it fits within the portfolio's requirements.
